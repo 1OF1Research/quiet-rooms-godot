@@ -1,0 +1,14 @@
+# Godot 4+ asset pack — files-only repository.
+# Nothing in this repo is a Godot project; these entries keep editor
+# and system files out if the pack folder is ever opened inside one.
+
+.godot/
+.import/
+*.tmp
+*.import
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
